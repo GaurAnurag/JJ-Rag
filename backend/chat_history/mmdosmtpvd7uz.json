@@ -1,0 +1,17 @@
+{
+  "id": "mmdosmtpvd7uz",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "system",
+      "content": "❌ Upload blocked: Only **Admins** have permission to upload Standard Operating Procedures. Please select Admin role to test uploads.",
+      "sources": []
+    },
+    {
+      "role": "system",
+      "content": "✅ Successfully uploaded \"Complaint Handling.pdf\". Background parsing is now in progress. You can start asking questions in a few seconds.",
+      "sources": []
+    }
+  ],
+  "timestamp": "2026-03-05T16:35:46.899826Z"
+}

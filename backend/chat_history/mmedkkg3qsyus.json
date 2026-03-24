@@ -1,0 +1,171 @@
+{
+  "id": "mmedkkg3qsyus",
+  "title": "hi how you can help me today",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi how you can help me today",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "Hello! I'm here to assist you with any questions related to pharmaceutical compliance, including SOPs, CAPA processes, deviation management, and GxP compliance. How can I help you today?",
+      "sources": [
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 6,
+          "text_snippet": "12.0 APPENDICES \nAppendix A: RCA Templates \nA1: 5 Whys Template (Excerpt) \n1. Problem Statement: (Define the defect clearly) \n2. Why 1: (Immediate cause) \n3. Why 2: (Cause of Why 1) \n4. Why 3: (Cause ...",
+          "ref_id": 1
+        },
+        {
+          "source": "Change Control.pdf",
+          "page": 3,
+          "text_snippet": "• \nEnsures compliance with 21 CFR 211.100 and 21 CFR 820 requirements. \n• \nProvides final authorization for change implementation and closure. \n• \nMonitors eQMS audit trails to ensure data integrity d...",
+          "ref_id": 2
+        },
+        {
+          "source": "Quality Risk Management (ICH Q9 aligned).pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Quality Risk Management (ICH Q9 aligned) \nDocument Number: JNJ-GQMS-010 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \n \n1.0 PURPOSE \n1...",
+          "ref_id": 3
+        },
+        {
+          "source": "Quality Risk Management (ICH Q9 aligned).pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Quality Risk Management (ICH Q9 aligned) \nDocument Number: JNJ-GQMS-010 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \n \n1.0 PURPOSE \n1...",
+          "ref_id": 4
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 8,
+          "text_snippet": "• \nAction Plan Approval: R: QCU | A: QRB | C: Reg Affairs | I: Global Quality \n• \nExecution: R: Assigned SMEs | A: CAPA Owner | C: QCU | I: QRB \n• \nEffectiveness Check: R: CAPA Owner | A: QCU | C: Val...",
+          "ref_id": 5
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "what is capa and give me workflow diagram .",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "### What is CAPA?\n\n**Corrective and Preventive Action (CAPA)** is a systematic approach used in the pharmaceutical industry to identify, investigate, correct, and prevent the recurrence of nonconformities, deviations, and quality issues. The CAPA process is essential for maintaining product quality, ensuring patient safety, and complying with regulatory requirements.\n\n#### Key Objectives of CAPA:\n- **Identify** systemic quality issues.\n- **Investigate** root causes of nonconformities.\n- **Implement** corrective actions to address root causes.\n- **Establish** preventive measures to avoid recurrence.\n\n### CAPA Workflow Overview\n\nThe CAPA workflow typically involves several key steps, which can be summarized as follows:\n\n1. **Identification & Intake**\n   - Sources of CAPA initiation (e.g., deviations, customer complaints).\n   - Logging the CAPA request in the electronic Quality Management System (eQMS).\n\n2. **Risk Assessment**\n   - Initial risk triage using a risk matrix to classify the CAPA.\n\n3. **Investigation & Root Cause Analysis (RCA)**\n   - Conducting a structured RCA using methodologies like 5 Whys or Fishbone Diagram.\n   - Documenting findings and root causes.\n\n4. **CAPA Plan Development**\n   - Creating an action plan that includes containment, corrective, and preventive actions.\n   - Assessing regulatory impacts.\n\n5. **Implementation**\n   - Executing the CAPA plan and documenting evidence of completion.\n   - Linking to change control if necessary.\n\n6. **Effectiveness Verification**\n   - Conducting effectiveness checks to ensure the CAPA resolved the issue.\n   - Approving closure based on predefined acceptance criteria.\n\n7. **Escalation and Governance**\n   - Managing overdue CAPAs and failed effectiveness checks through established escalation procedures.\n\n### CAPA Workflow Diagram\n\nWhile I cannot create visual diagrams directly, I can describe how you might structure a CAPA workflow diagram:\n\n1. **Start**: Identify Quality Issue\n2. **Log CAPA Request**: eQMS Entry\n3. **Risk Assessment**: Classify Risk Level\n4. **Investigation**: Conduct RCA\n5. **Develop CAPA Plan**: Action Items\n   - Containment Actions\n   - Corrective Actions\n   - Preventive Actions\n6. **Implement CAPA**: Execute Plan\n7. **Effectiveness Check**: Verify Results\n8. **Closure**: Approve and Document\n9. **Escalation**: If necessary, escalate overdue or failed CAPAs\n10. **End**: Continuous Monitoring\n\nThis structured approach ensures that all aspects of CAPA are managed effectively and in compliance with regulatory standards [Reference 5].",
+      "sources": [
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 3,
+          "text_snippet": "• \nMajor (Medium Risk): Significant impact on product quality, validated states, or QMS \ncompliance, but no direct threat to patient safety. Requires QRB approval and resolution \nwithin 60 days. \n• \nM...",
+          "ref_id": 1
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 8,
+          "text_snippet": "• \nAction Plan Approval: R: QCU | A: QRB | C: Reg Affairs | I: Global Quality \n• \nExecution: R: Assigned SMEs | A: CAPA Owner | C: QCU | I: QRB \n• \nEffectiveness Check: R: CAPA Owner | A: QCU | C: Val...",
+          "ref_id": 2
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 7,
+          "text_snippet": "• \nMother Nature (Environment): Temperature, humidity, cleanroom controls. \nAppendix B: Risk Scoring Matrix \n• \nSeverity (1-3): 1=Low (No patient/compliance impact), 2=Medium (Potential \ncompliance im...",
+          "ref_id": 3
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 4,
+          "text_snippet": "7.3.1 SMART Criteria: All corrective and preventive actions must be Specific, Measurable, \nAchievable, Relevant, and Time-bound. 7.3.2 Action Types: The plan must explicitly \ndifferentiate between: \n•...",
+          "ref_id": 4
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Corrective and Preventive Action (CAPA) Management \nDocument Number: JNJ-GQMS-002 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepart...",
+          "ref_id": 5
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "hi what is capa and its work flow .",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "Hello! CAPA stands for Corrective and Preventive Action. It is a systematic approach used in the pharmaceutical industry to identify, investigate, correct, and prevent the recurrence of nonconformities, deviations, and quality issues. Below is an overview of the CAPA workflow:\n\n### CAPA Workflow Overview\n\n1. **Identification & Intake**\n   - **Sources of CAPA**: Initiated from critical or recurrent deviations, OOS/OOT investigations, customer complaints, audit findings, and management reviews.\n   - **eQMS Logging**: CAPA requests must be logged in the electronic Quality Management System (eQMS) within 3 business days.\n   - **Initial Risk Triage**: The Quality Control Unit (QCU) reviews the intake and assigns a risk classification.\n\n2. **Investigation & Root Cause Analysis (RCA)**\n   - **Methodologies**: Use structured RCA methodologies such as 5 Whys, Ishikawa Diagram, or Fault Tree Analysis.\n   - **Evidence Collection**: Test hypotheses against objective evidence and document findings.\n   - **Data Integrity Verification**: Assess if data integrity issues contributed to the root cause.\n\n3. **CAPA Plan Development**\n   - **SMART Criteria**: Actions must be Specific, Measurable, Achievable, Relevant, and Time-bound.\n   - **Action Types**: Differentiate between containment, corrective, and preventive actions.\n   - **Regulatory Impact Assessment**: Evaluate if actions require regulatory notifications.\n\n4. **Implementation**\n   - **Change Control Linkage**: Any CAPA action requiring changes to validated systems must go through the Change Control process.\n   - **Documentation**: Upload objective evidence of completion to the eQMS.\n   - **Communication**: Notify stakeholders of significant process changes.\n\n5. **Effectiveness Verification**\n   - **Effectiveness Check (EC) Plan**: Define acceptance criteria to verify the CAPA's effectiveness.\n   - **Monitoring Period**: Specify a defined monitoring period to assess effectiveness.\n   - **Closure Criteria**: If the EC meets criteria, the CAPA is closed; if not, a new CAPA must be generated.\n\n6. **Escalation and Governance**\n   - **Overdue Thresholds**: Notify Site Quality Head for overdue CAPAs and escalate to Segment Quality Head if overdue by >90 days.\n   - **Failed Effectiveness Checks**: Present failed ECs to the Quality Review Board (QRB) for assessment.\n\nThis structured approach ensures that quality issues are addressed comprehensively, maintaining compliance and protecting patient safety [Reference 1][Reference 3][Reference 4].",
+      "sources": [
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 3,
+          "text_snippet": "• \nMajor (Medium Risk): Significant impact on product quality, validated states, or QMS \ncompliance, but no direct threat to patient safety. Requires QRB approval and resolution \nwithin 60 days. \n• \nM...",
+          "ref_id": 1
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 4,
+          "text_snippet": "7.3.1 SMART Criteria: All corrective and preventive actions must be Specific, Measurable, \nAchievable, Relevant, and Time-bound. 7.3.2 Action Types: The plan must explicitly \ndifferentiate between: \n•...",
+          "ref_id": 2
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Corrective and Preventive Action (CAPA) Management \nDocument Number: JNJ-GQMS-002 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepart...",
+          "ref_id": 3
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 7,
+          "text_snippet": "• \nMother Nature (Environment): Temperature, humidity, cleanroom controls. \nAppendix B: Risk Scoring Matrix \n• \nSeverity (1-3): 1=Low (No patient/compliance impact), 2=Medium (Potential \ncompliance im...",
+          "ref_id": 4
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 5,
+          "text_snippet": "repeat of a previously \"closed\" CAPA, this signals a systemic QMS failure. It must be classified \nas a Critical risk and escalated to Global Quality Assurance. 8.4 Regulatory Triggers: Any \nCAPA ident...",
+          "ref_id": 5
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "what you give source reference in it",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "I provide source references in the format of [Reference N], where \"N\" corresponds to the specific reference document from which the information is derived. This helps ensure that the information is traceable and verifiable based on the provided reference documents. If you have a specific question or need information from a particular reference, feel free to ask!",
+      "sources": [
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 6,
+          "text_snippet": "12.0 APPENDICES \nAppendix A: RCA Templates \nA1: 5 Whys Template (Excerpt) \n1. Problem Statement: (Define the defect clearly) \n2. Why 1: (Immediate cause) \n3. Why 2: (Cause of Why 1) \n4. Why 3: (Cause ...",
+          "ref_id": 1
+        },
+        {
+          "source": "Supplier Quality Management.pdf",
+          "page": 6,
+          "text_snippet": "1. Product Criticality: (5 = Direct impact on SISPQ, API, Sterile boundary; 1 = Indirect \nmaterial). \n2. Regulatory History: (5 = Warning Letter/OAI within 3 years; 1 = NAI on last \ninspection). \n3. P...",
+          "ref_id": 2
+        },
+        {
+          "source": "Supplier Quality Management.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Supplier Quality Management \nDocument Number: JNJ-GQMS-009 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepartment: Global Quality Ma...",
+          "ref_id": 3
+        },
+        {
+          "source": "Data Integrity & Electronic Records (21 CFR Part 11).pdf",
+          "page": 2,
+          "text_snippet": "administrative systems that do not generate or hold GxP data, and systems where paper is \nthe designated and controlled raw data (provided the electronic system is not relied upon \nfor regulatory deci...",
+          "ref_id": 4
+        },
+        {
+          "source": "Data Integrity & Electronic Records (21 CFR Part 11).pdf",
+          "page": 2,
+          "text_snippet": "administrative systems that do not generate or hold GxP data, and systems where paper is \nthe designated and controlled raw data (provided the electronic system is not relied upon \nfor regulatory deci...",
+          "ref_id": 5
+        }
+      ]
+    }
+  ],
+  "timestamp": "2026-03-06T04:13:15.308126Z"
+}

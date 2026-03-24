@@ -1,0 +1,171 @@
+{
+  "id": "mmee78h2vvl73",
+  "title": "hi what is time now  and date",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi what is time now  and date",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "Hello! I can't provide real-time information, but you can easily check the current date and time on your device. If you have any questions about pharmaceutical compliance or related topics, feel free to ask!",
+      "sources": [
+        {
+          "source": "Deviation and Out-of-Specification (OOS) Management.pdf",
+          "page": 8,
+          "text_snippet": "• \nCenter Right: Line graph of Average Closure Time (Trailing 12 months). \n• \nBottom: List of overdue investigations flagged for Executive Escalation.",
+          "ref_id": 1
+        },
+        {
+          "source": "Training Management.pdf",
+          "page": 5,
+          "text_snippet": "11.1 Zero Tolerance Policy: Personnel are strictly prohibited from performing any GxP task for \nwhich they have not completed the required, active training in the LMS. 11.2 Immediate \nSuspension: If a...",
+          "ref_id": 2
+        },
+        {
+          "source": "Training Management.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Training Management \nDocument Number: JNJ-GQMS-006 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepartment: Global Quality Management...",
+          "ref_id": 3
+        },
+        {
+          "source": "Quality Risk Management (ICH Q9 aligned).pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Quality Risk Management (ICH Q9 aligned) \nDocument Number: JNJ-GQMS-010 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \n \n1.0 PURPOSE \n1...",
+          "ref_id": 4
+        },
+        {
+          "source": "Quality Risk Management (ICH Q9 aligned).pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Quality Risk Management (ICH Q9 aligned) \nDocument Number: JNJ-GQMS-010 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \n \n1.0 PURPOSE \n1...",
+          "ref_id": 5
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "what is capa and its workflow .",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "### What is CAPA?\n\n**Corrective and Preventive Action (CAPA)** is a systematic approach used in the pharmaceutical industry to identify, investigate, correct, and prevent the recurrence of nonconformities, deviations, and quality issues. The CAPA process is essential for maintaining product quality, ensuring patient safety, and complying with regulatory requirements.\n\n### CAPA Workflow\n\nThe CAPA workflow consists of several key steps, each designed to ensure thorough investigation and resolution of quality issues. Below is an overview of the CAPA workflow:\n\n#### 1. Identification & Intake\n- **Sources of CAPA Initiation**:\n  - Critical or recurrent deviations/nonconformances.\n  - Out-of-Specification (OOS) or Out-of-Trend (OOT) investigations.\n  - Customer complaints and Medical Device Reports (MDRs).\n  - Internal audits and external health authority inspection findings.\n  - Statistical process control adverse trends.\n  - Management review or quality metric trend signals.\n- **eQMS Logging**: CAPA requests must be logged in the validated electronic Quality Management System (eQMS) within 3 business days of identifying the issue.\n\n#### 2. Investigation & Root Cause Analysis (RCA)\n- **Methodologies**: The CAPA Owner must use structured RCA methodologies, such as:\n  - 5 Whys for moderately complex issues.\n  - Ishikawa (Fishbone) Diagram for complex issues.\n  - Fault Tree Analysis (FTA) for highly complex failures.\n- **Evidence Collection**: All hypotheses must be tested against objective evidence, and data must be attached to the eQMS record.\n\n#### 3. CAPA Plan Development\n- **SMART Criteria**: Actions must be Specific, Measurable, Achievable, Relevant, and Time-bound.\n- **Action Types**:\n  - **Containment**: Immediate actions to quarantine affected products.\n  - **Corrective**: Permanent fixes for the identified root cause.\n  - **Preventive**: Updates to procedures or systems to prevent recurrence.\n- **Regulatory Impact Assessment**: Evaluate if actions require regulatory notifications.\n\n#### 4. Implementation\n- **Change Control Linkage**: Any CAPA actions requiring modifications must follow the Change Control process.\n- **Documentation**: Objective evidence of completion must be uploaded to the eQMS.\n- **Communication**: Significant changes must be communicated to stakeholders before implementation.\n\n#### 5. Effectiveness Verification\n- **Effectiveness Check (EC) Plan**: Each CAPA must have a predefined EC plan to verify that the actions taken were effective.\n- **Monitoring Period**: Specify the duration for monitoring the effectiveness of the CAPA.\n- **Closure Criteria**: If the EC meets acceptance criteria, the CAPA can be closed; if not, a new CAPA must be generated.\n\n#### 6. Escalation and Governance\n- **Overdue Thresholds**: CAPAs overdue by >30 days require notification to the Site Quality Head; those overdue by >90 days require escalation to the Segment Quality Head.\n- **Failed Effectiveness Checks**: Any CAPA that fails its EC must be presented to the Quality Review Board (QRB) for further assessment.\n\n### Conclusion\n\nThe CAPA process is a critical component of the pharmaceutical quality management system, ensuring that quality issues are addressed systematically and effectively to maintain compliance and protect patient safety [Reference 1][Reference 4][Reference 3].",
+      "sources": [
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 3,
+          "text_snippet": "• \nMajor (Medium Risk): Significant impact on product quality, validated states, or QMS \ncompliance, but no direct threat to patient safety. Requires QRB approval and resolution \nwithin 60 days. \n• \nM...",
+          "ref_id": 1
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 7,
+          "text_snippet": "• \nMother Nature (Environment): Temperature, humidity, cleanroom controls. \nAppendix B: Risk Scoring Matrix \n• \nSeverity (1-3): 1=Low (No patient/compliance impact), 2=Medium (Potential \ncompliance im...",
+          "ref_id": 2
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 4,
+          "text_snippet": "7.3.1 SMART Criteria: All corrective and preventive actions must be Specific, Measurable, \nAchievable, Relevant, and Time-bound. 7.3.2 Action Types: The plan must explicitly \ndifferentiate between: \n•...",
+          "ref_id": 3
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Corrective and Preventive Action (CAPA) Management \nDocument Number: JNJ-GQMS-002 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepart...",
+          "ref_id": 4
+        },
+        {
+          "source": "Corrective and Preventive Action (CAPA) Management.pdf",
+          "page": 5,
+          "text_snippet": "repeat of a previously \"closed\" CAPA, this signals a systemic QMS failure. It must be classified \nas a Critical risk and escalated to Global Quality Assurance. 8.4 Regulatory Triggers: Any \nCAPA ident...",
+          "ref_id": 5
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "hi what is complain handling .",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "Hello! Complaint handling in the pharmaceutical industry refers to the systematic process of receiving, logging, evaluating, investigating, reporting, and trending product quality complaints. This process is crucial for ensuring patient safety and maintaining product quality. \n\n### Key Aspects of Complaint Handling:\n\n1. **Purpose**:\n   - To evaluate complaints for potential impacts on patient safety and product quality.\n   - To ensure timely regulatory reporting to health authorities.\n\n2. **Scope**:\n   - Applies to all global facilities and products, including pharmaceuticals, biological products, and medical devices.\n   - Covers complaints from various sources, including patients, healthcare professionals, and regulatory agencies.\n\n3. **Process**:\n   - **Intake and Logging**: Complaints must be logged within 24 hours of receipt.\n   - **Investigation**: A thorough investigation is conducted to determine the root cause.\n   - **Reporting**: Regulatory reports are submitted as required.\n\n4. **Roles**:\n   - **Complaint Handling Unit (CHU)**: Responsible for intake and coordination of investigations.\n   - **Quality Control Unit (QCU)**: Reviews and approves investigations.\n   - **Regulatory Affairs (RA)**: Handles regulatory reportability assessments.\n\n5. **Compliance**:\n   - Must adhere to regulatory standards such as 21 CFR Part 211.198 and 21 CFR Part 820.198.\n\nThis structured approach helps in identifying and addressing issues effectively, thereby improving product quality and safety [Reference 3][Reference 4].",
+      "sources": [
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 3,
+          "text_snippet": "6.1 Complaint Handling Unit (CHU): \n• \nResponsible (R) for the intake, logging, initial triage, and coordination of the complaint \ninvestigation. \n• \nAccountable (A) for ensuring the complaint file is...",
+          "ref_id": 1
+        },
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 3,
+          "text_snippet": "6.1 Complaint Handling Unit (CHU): \n• \nResponsible (R) for the intake, logging, initial triage, and coordination of the complaint \ninvestigation. \n• \nAccountable (A) for ensuring the complaint file is...",
+          "ref_id": 2
+        },
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Complaint Handling \nDocument Number: JNJ-GQMS-008 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepartment: Global Quality Management ...",
+          "ref_id": 3
+        },
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 1,
+          "text_snippet": "STANDARD OPERATING PROCEDURE \nDocument Title: Complaint Handling \nDocument Number: JNJ-GQMS-008 \nEffective Date: 01-MAR-2026 \nRevision: Rev 01 (Initial Release) \nDepartment: Global Quality Management ...",
+          "ref_id": 4
+        },
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 6,
+          "text_snippet": "electronic signatures. 9.2 Audit Trails: The eQMS must maintain a secure, computer-generated, \ntime-stamped audit trail tracking every modification to the complaint record. Retroactive \ndocumentation ...",
+          "ref_id": 5
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "what is regulatory  affairs .",
+      "sources": []
+    },
+    {
+      "role": "bot",
+      "content": "Regulatory Affairs is a critical function within the pharmaceutical and medical device industries that focuses on ensuring that companies comply with all of the regulations and laws pertaining to their products. Here are the key aspects of Regulatory Affairs:\n\n### Key Responsibilities\n- **Compliance**: Ensuring that products meet all regulatory requirements before they can be marketed. This includes compliance with local, national, and international regulations.\n- **Submissions**: Preparing and submitting documentation to regulatory agencies (e.g., FDA, EMA) for product approvals, including Investigational New Drug (IND) applications, New Drug Applications (NDA), and marketing authorizations.\n- **Communication**: Acting as a liaison between the company and regulatory authorities, facilitating communication regarding product development, safety, and efficacy.\n- **Monitoring**: Keeping track of changes in regulations and guidelines that may affect the company’s products and practices.\n- **Training**: Educating internal teams about regulatory requirements and ensuring that all departments understand compliance obligations.\n\n### Importance\n- **Product Safety and Efficacy**: Regulatory Affairs ensures that products are safe and effective for consumers, which is paramount in the pharmaceutical and medical device industries.\n- **Market Access**: Successful navigation of regulatory pathways is essential for bringing products to market and maintaining competitive advantage.\n- **Risk Management**: Helps in identifying and mitigating risks associated with product development and marketing.\n\nRegulatory Affairs professionals must have a deep understanding of the regulatory landscape, scientific principles, and the specific requirements of the markets in which their products are sold.",
+      "sources": [
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 2,
+          "text_snippet": "314.81: Field Alert Reports (FAR). 3.5 21 CFR Part 803: Medical Device Reporting (MDR). 3.6 \n21 CFR Part 600.14: Biological Product Deviation Reporting (BPDR). 3.7 ICH Q9 (R1): Quality \nRisk Managemen...",
+          "ref_id": 1
+        },
+        {
+          "source": "Complaint Handling.pdf",
+          "page": 2,
+          "text_snippet": "314.81: Field Alert Reports (FAR). 3.5 21 CFR Part 803: Medical Device Reporting (MDR). 3.6 \n21 CFR Part 600.14: Biological Product Deviation Reporting (BPDR). 3.7 ICH Q9 (R1): Quality \nRisk Managemen...",
+          "ref_id": 2
+        },
+        {
+          "source": "Document Control.pdf",
+          "page": 2,
+          "text_snippet": "Document Controls. 3.3 21 CFR Part 11: Electronic Records; Electronic Signatures. 3.4 ICH \nQ10: Pharmaceutical Quality System. 3.5 ISO 13485:2016: Medical devices — Quality \nmanagement systems — Requi...",
+          "ref_id": 3
+        },
+        {
+          "source": "Data Integrity & Electronic Records (21 CFR Part 11).pdf",
+          "page": 2,
+          "text_snippet": "administrative systems that do not generate or hold GxP data, and systems where paper is \nthe designated and controlled raw data (provided the electronic system is not relied upon \nfor regulatory deci...",
+          "ref_id": 4
+        },
+        {
+          "source": "Data Integrity & Electronic Records (21 CFR Part 11).pdf",
+          "page": 2,
+          "text_snippet": "administrative systems that do not generate or hold GxP data, and systems where paper is \nthe designated and controlled raw data (provided the electronic system is not relied upon \nfor regulatory deci...",
+          "ref_id": 5
+        }
+      ]
+    }
+  ],
+  "timestamp": "2026-03-06T04:56:23.297071Z"
+}
